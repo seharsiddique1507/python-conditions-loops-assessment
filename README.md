@@ -199,7 +199,7 @@ The following test cases describe the expected behavior. They can be repeated by
 ## 8. Author Details
 
 - **Name:** Sehar Siddique
-- **GitHub Username:** `YOUR_GITHUB_USERNAME`
-- **Email:** `YOUR_EMAIL_ADDRESS`
+- **GitHub Username:** `seharsiddique1507`
+- **Email:** `seharsiddique15@gmail.com`
 
-> Before submitting, replace `YOUR_GITHUB_USERNAME` and `YOUR_EMAIL_ADDRESS` with your actual GitHub username and email address.
+
