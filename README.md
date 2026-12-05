@@ -89,7 +89,7 @@ On some systems, use `python3` instead of `python`.
 
 **Sample input**
 ```text
-Enter student name: Ayesha Khan
+Enter student name: Ayesha
 Enter marks percentage: 92
 Enter attendance percentage: 90
 Enter monthly family income (Rs.): 45000
@@ -98,7 +98,7 @@ Enter monthly family income (Rs.): 45000
 **Sample output**
 ```text
 SCHOLARSHIP EVALUATION REPORT
-Student Name          : Ayesha Khan
+Student Name          : Ayesha
 Marks                 : 92.00%
 Attendance            : 90.00%
 Monthly Family Income : Rs. 45,000.00
