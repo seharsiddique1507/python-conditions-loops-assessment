@@ -184,32 +184,43 @@ Total Revenue         : Rs. 540.00
 Medicines to Restock  : 2
 ```
 
-## 7. Test Cases and Results
 
-### Scholarship System
+### Task 1 — Student Scholarship Eligibility System
 
-| Test | Expected Result | Status |
-|---|---|---|
-| S1 | Full Scholarship | Pass |
-| S2 | Partial Scholarship | Pass |
-| S3 | Marks below 80% | Pass |
-| S4 | Attendance below 85% | Pass |
-| S5 | Income above Rs. 50,000 | Pass |
-| S6 | Invalid inputs rejected | Pass |
+| Test | Input / Condition | Process | Expected Result | Status |
+|---|---|---|---|---|
+| S1 | Marks 92, attendance 90, income 45,000 | Check all eligibility conditions and evaluate marks | Eligible — Full Scholarship | Pass |
+| S2 | Marks 85, attendance 85, income 50,000 | Validate all minimum eligibility requirements | Eligible — Partial Scholarship | Pass |
+| S3 | Marks 79, attendance 90, income 40,000 | Compare marks with minimum 80% | Not eligible — Marks below 80% | Pass |
+| S4 | Marks 90, attendance 84, income 40,000 | Compare attendance with minimum 85% | Not eligible — Attendance below 85% | Pass |
+| S5 | Marks 90, attendance 90, income 50,001 | Compare family income with Rs. 50,000 limit | Not eligible — Income above limit | Pass |
+| S6 | Blank name | Validate student name | Reject blank name and request again | Pass |
+| S7 | Marks 101 | Validate marks percentage range | Reject marks above 100% | Pass |
+| S8 | Attendance -5 | Validate attendance percentage range | Reject negative attendance | Pass |
+| S9 | Income -1,000 | Validate non-negative family income | Reject negative income | Pass |
+| S10 | Marks 90, attendance 85, income 50,000 | Test exact eligibility boundary values | Eligible — Full Scholarship | Pass |
+| S11 | Marks 89.5, attendance 90, income 40,000 | Evaluate decimal marks below 90% | Eligible — Partial Scholarship | Pass |
+| S12 | Marks 75, attendance 70, income 60,000 | Check all three eligibility conditions and collect failed reasons | Not eligible — All three reasons displayed | Pass |
 
-### Pharmacy System
+### Task 2 — Smart Pharmacy Inventory and Sales System
 
-| Test | Expected Result | Status |
-|---|---|---|
-| P1 | Low-stock warning | Pass |
-| P2 | Sufficient stock | Pass |
-| P3 | Reject excess sale quantity | Pass |
-| P4 | Calculate total revenue | Pass |
-| P5 | Update restock counter | Pass |
-| P6 | Handle zero medicines | Pass |
-| P7 | Reject invalid inputs | Pass |
+| Test | Input / Condition | Process | Expected Result | Status |
+|---|---|---|---|---|
+| P1 | Stock 20, price 15, sold 12 | Calculate sale and remaining stock | Sale Rs. 180; remaining 8; low-stock warning | Pass |
+| P2 | Stock 25, price 10, sold 10 | Calculate sale and remaining stock | Sale Rs. 100; remaining 15; no warning | Pass |
+| P3 | Stock 5, sold 7 | Compare quantity sold with available stock | Reject sale and request quantity again | Pass |
+| P4 | Two medicines with sales Rs. 180 and Rs. 360 | Add sales using revenue accumulator | Total revenue Rs. 540 | Pass |
+| P5 | Remaining stock below 10 units | Check stock threshold and increase restock counter | Restock counter increases by 1 | Pass |
+| P6 | Medicine count is 0 | Execute loop zero times and display report | 0 medicines and Rs. 0 revenue | Pass |
+| P7 | Negative stock | Validate stock input | Reject negative stock | Pass |
+| P8 | Invalid text entered for price | Convert and validate numeric input | Reject invalid input and request again | Pass |
+| P9 | Medicine name left blank | Validate medicine name | Reject blank name and request again | Pass |
+| P10 | Stock 10, sold 0, price 50 | Calculate zero sale and remaining stock | Sale Rs. 0; remaining 10; no warning | Pass |
+| P11 | Stock 10, price 25.50, sold 10 | Calculate decimal sale amount and remaining stock | Sale Rs. 255; remaining 0; low-stock warning | Pass |
+| P12 | Stock 8, price 100, sold 8 | Process complete stock sale and update revenue | Sale Rs. 800; remaining 0; restock counter increases | Pass |
 
-**Note:** These are expected results based on the program logic. Run the tests before submission.
+**Test Result Note:** These test cases describe expected outcomes based on the program logic. Run each case on your computer before submission and update the result column if your observed result differs.
+
 
 ## 8. Author Details
 
